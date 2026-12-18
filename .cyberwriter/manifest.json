@@ -5,11 +5,77 @@
       "files" : [
         "index.html"
       ],
+      "publishedAt" : "2026-12-18T05:37:33Z",
+      "slug" : "cyberwriter-guide",
+      "sourceHash" : "7b483eb792095bd3cedbcc1efa56f60f85d39ecd",
+      "sourceName" : "cyberWriter Guide.md",
+      "title" : "cyberWriter Guide"
+    },
+    {
+      "appVersion" : "3.997",
+      "files" : [
+        "index.html"
+      ],
       "publishedAt" : "2026-12-18T03:02:01Z",
       "slug" : "doi-10-1177-09246479261468499",
       "sourceHash" : "e68d320f25143e456855e5d0e7891f27442d681a",
       "sourceName" : "DOI 10.1177 09246479261468499.md",
       "title" : "DOI 10.1177 09246479261468499"
+    },
+    {
+      "appVersion" : "3.997",
+      "files" : [
+        "index.html"
+      ],
+      "publishedAt" : "2026-12-18T05:37:33Z",
+      "slug" : "dr-elena-vasquez",
+      "sourceHash" : "df087a46b91636348dd096dd426850652b664aa0",
+      "sourceName" : "Dr. Elena Vasquez.md",
+      "title" : "Dr. Elena Vasquez"
+    },
+    {
+      "appVersion" : "3.997",
+      "files" : [
+        "index.html"
+      ],
+      "publishedAt" : "2026-12-18T05:37:33Z",
+      "slug" : "embed-showcase",
+      "sourceHash" : "eaf0a07d7bac506d7ab8caf9f69e8d923917b7dc",
+      "sourceName" : "Embed Showcase.md",
+      "title" : "Embed Showcase"
+    },
+    {
+      "appVersion" : "3.997",
+      "files" : [
+        "index.html"
+      ],
+      "publishedAt" : "2026-12-18T05:37:33Z",
+      "slug" : "entangled-labs",
+      "sourceHash" : "ceb195aa0e99c8d13deed2bea80fb09ee3edfa3d",
+      "sourceName" : "Entangled Labs.md",
+      "title" : "Entangled Labs"
+    },
+    {
+      "appVersion" : "3.997",
+      "files" : [
+        "index.html"
+      ],
+      "publishedAt" : "2026-12-18T05:37:33Z",
+      "slug" : "flashcard-demo",
+      "sourceHash" : "6bd6858d8142f422692adff27609f37869d32478",
+      "sourceName" : "Flashcard Demo.md",
+      "title" : "Flashcard Demo"
+    },
+    {
+      "appVersion" : "3.997",
+      "files" : [
+        "index.html"
+      ],
+      "publishedAt" : "2026-12-18T05:37:33Z",
+      "slug" : "glow",
+      "sourceHash" : "451aab94a8da96d452ecd54d6786f8d73b039ad1",
+      "sourceName" : "GLOW.md",
+      "title" : "GLOW"
     },
     {
       "appVersion" : "3.997",
