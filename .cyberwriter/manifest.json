@@ -93,6 +93,18 @@
       "files" : [
         "index.html"
       ],
+      "protected" : true,
+      "publishedAt" : "2026-12-21T04:33:12Z",
+      "slug" : "p-m5c3zuidb3im",
+      "sourceHash" : "",
+      "sourceName" : "protected-63f0ffd578a3ac29ea87",
+      "title" : "Protected page"
+    },
+    {
+      "appVersion" : "3.997",
+      "files" : [
+        "index.html"
+      ],
       "publishedAt" : "2026-12-18T05:28:14Z",
       "slug" : "pathophysiology-open-questions-and",
       "sourceHash" : "1879dd8c3d5c9e6e8ed42da15a7aea09a12edd76",
