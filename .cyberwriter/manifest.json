@@ -89,6 +89,18 @@
       "title" : "GLOW"
     },
     {
+      "appVersion" : "1.0.0-beta.3",
+      "files" : [
+        "index.html"
+      ],
+      "protected" : true,
+      "publishedAt" : "2026-12-24T08:12:49Z",
+      "slug" : "habitat-design",
+      "sourceHash" : "",
+      "sourceName" : "protected-63684c3b81388f203dad",
+      "title" : "Protected page"
+    },
+    {
       "appVersion" : "3.997",
       "files" : [
         "index.html"
